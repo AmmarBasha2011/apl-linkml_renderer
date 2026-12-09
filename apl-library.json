@@ -1,20 +1,20 @@
 {
-  "name": "linkml_renderer",
-  "package": "linkml-renderer",
-  "version": "1.0.0",
-  "title": "مكتبة linkml_renderer — مكتبة linkml_renderer للغة APL للغة APL",
-  "description": "مكتبة linkml_renderer للغة APL. كلمات عربية للغة APL تلف حزمة linkml_renderer.",
-  "entry": "linkml_renderer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "linkml-renderer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "linkml_renderer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-linkml_renderer"
+ "name": "linkml_renderer",
+ "package": "linkml-renderer",
+ "version": "1.0.0",
+ "title": "مكتبة linkml_renderer للغة APL",
+ "description": "مكتبة linkml_renderer للغة APL. كلمات عربية للغة APL تلف حزمة linkml_renderer.",
+ "entry": "linkml_renderer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "linkml-renderer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "linkml_renderer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-linkml_renderer"
 }
